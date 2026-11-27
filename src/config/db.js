@@ -1,6 +1,6 @@
 // CONEXAO COM O BANCO: os dados de acesso vem do arquivo .env,
 // que NAO vai para o GitHub.
-
+require("dotenv").config();
 const mysql = require("mysql2/promise");
 
 const db = mysql.createPool({
