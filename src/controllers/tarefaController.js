@@ -38,6 +38,14 @@ async function atualizarParcial(req, res) {
   }
   res.status(200).json(tarefa);
 }
+async function deletar(req, res) {
+  const apagou = await tarefaService.deletarTarefa(req.params.id);
+  if (!apagou) {
+    res.status(404).json({ erro: "Tarefa nao encontrada" });
+    return;
+  }
+  res.status(204).send();
+}
 
 module.exports = {
   listar,
@@ -45,6 +53,5 @@ module.exports = {
   criar,
   atualizar,
   atualizarParcial,
+  deletar,
 };
-
-
