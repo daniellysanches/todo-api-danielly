@@ -5,9 +5,10 @@
 DROP DATABASE IF EXISTS todo;
 CREATE DATABASE todo;
 USE todo;
+
 CREATE TABLE categorias (
-    id INT AUTO_INCREMENT PRIMARY KEY,
-    nome VARCHAR (50) NOT NULL
+id INT AUTO_INCREMENT PRIMARY KEY,
+nome VARCHAR(50) NOT NULL
 );
 
 CREATE TABLE tarefas (
@@ -16,8 +17,9 @@ CREATE TABLE tarefas (
   prioridade VARCHAR(10) NOT NULL,
   status VARCHAR(10) NOT NULL,
   categoria_id INT,
-  FOREIGN KEY (categoria_id) REFERENCES ________(id)
+  FOREIGN KEY (categoria_id) REFERENCES ___________________(id)
 );
+
 INSERT INTO categorias (nome) VALUES
 ('Escola'),
 ('Casa'),
@@ -25,8 +27,7 @@ INSERT INTO categorias (nome) VALUES
 
 INSERT INTO tarefas (titulo, prioridade, status, categoria_id) VALUES
   ('Estudar para a prova de PBE', 'alta', 'fazendo', 1),
-  ('Lavar a louça', 'media', 'feita', _____),
+  ('Lavar a louça', 'media', 'feita',  ___),
   ('Arrumar o quarto', 'baixa', 'a fazer', 2);
-
 
 SELECT * FROM tarefas;
